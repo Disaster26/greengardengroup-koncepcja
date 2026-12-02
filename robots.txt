@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://greengardengroup.pl/sitemap.xml

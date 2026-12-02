@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Green Garden Group - serwis samochodowy i BMW, odbiór gruzu, OZE | Poddębie</title>
+<meta name="description" content="Trzy działy w jednym miejscu: warsztat i serwis BMW z obsługą szkód OC/AC, odbiór odpadów budowlanych w big bagach oraz fotowoltaika i pompy ciepła z obsługą dotacji. Poddębie, ul. Nasielska 15.">
+<link rel="canonical" href="https://greengardengroup.pl/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Green Garden Group - Moto, Recykling, Eco">
+<meta property="og:description" content="Czysta przyszłość. Realne rozwiązania.">
+<meta property="og:image" content="img/fotowoltaika.webp">
+<link rel="icon" href="img/ikona-48.png" sizes="48x48">
+<link rel="icon" href="img/ikona-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" as="image" href="img/bigbag-720.webp" imagesrcset="img/bigbag-720.webp 720w, img/bigbag.webp 1206w" imagesizes="(min-width:900px) 34vw, 100vw" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/p-latin-800.woff2" crossorigin>
+<style>
+@font-face{font-family:P;src:url(fonts/p-latin-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2022,U+2026}
+@font-face{font-family:P;src:url(fonts/p-latin-ext-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:P;src:url(fonts/p-latin-600.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2022,U+2026}
+@font-face{font-family:P;src:url(fonts/p-latin-ext-600.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:P;src:url(fonts/p-latin-800.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2022,U+2026}
+@font-face{font-family:P;src:url(fonts/p-latin-ext-800.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0100-024F}
+:root{--ziel:#0A7A12;--ziel-c:#075E0D;--ziel-j:#3DAA2B;--czarny:#111412;--szary:#F1F3F2;--linia:#DCE1DD;--tekst:#454C47;--nag:68px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:400 16.5px/1.65 P,"Segoe UI",Arial,sans-serif;color:var(--czarny);background:#fff}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-weight:800;line-height:1.1;letter-spacing:-.025em;margin:0}
+h2{font-size:clamp(30px,4vw,48px)}
+/* lisc z logo */
+.lisc{display:inline-block;width:22px;height:22px;flex:none;color:var(--ziel-j)}
+/* naglowek */
+.top{position:sticky;top:0;z-index:50;height:var(--nag);background:#fff;border-bottom:1px solid var(--linia)}
+.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:none;padding:0 clamp(16px,3vw,40px)}
+.marka img{width:auto;height:54px}
+.menu{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:600}
+.menu a{text-decoration:none;padding:6px 0}
+.menu a:not(.tel):hover{color:var(--ziel)}
+.menu .tel{background:var(--ziel);color:#fff;padding:11px 18px;border-radius:999px 0 999px 0}
+.menu .tel:hover{background:var(--ziel-c)}
+.burger{display:none}
+/* pierwszy ekran: trzy filary */
+.hero{position:relative;height:calc(100svh - var(--nag));min-height:580px;max-height:1150px;color:#fff;overflow:hidden;background:var(--czarny)}
+.filary{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--ziel-j)}
+.filar{position:relative;overflow:hidden}
+.filar img{width:100%;height:100%;object-fit:cover}
+.filar span{position:absolute;top:22px;left:22px;z-index:2;display:flex;align-items:center;gap:8px;background:rgba(17,20,18,.78);padding:8px 16px 8px 12px;font-weight:800;font-size:15px;letter-spacing:.04em;border-radius:999px 0 999px 0}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,9,.55),rgba(8,12,9,0) 55%),linear-gradient(180deg,rgba(8,12,9,0) 28%,rgba(8,12,9,.62) 56%,rgba(8,12,9,.93) 100%);pointer-events:none}
+.hero-tresc{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:0 clamp(20px,4vw,56px) clamp(32px,6vh,64px)}
+.hero h1{font-size:clamp(38px,4.6vw,70px);max-width:17ch}
+.haslo{display:flex;align-items:center;gap:10px;font-weight:600;color:#BFE6B5;margin:0 0 14px;font-size:clamp(15px,1.2vw,18px)}
+.hero p.opis{font-size:clamp(16.5px,1.25vw,19px);max-width:62ch;margin:18px 0 0;color:#ECEFEC}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;font:800 16.5px/1 P,Arial,sans-serif;text-decoration:none;border-radius:999px 0 999px 0;transition:background .2s;border:0;cursor:pointer}
+.btn-z{background:var(--ziel);color:#fff}
+.btn-z:hover{background:var(--ziel-c)}
+.btn-b{background:#fff;color:var(--czarny)}
+.btn-b:hover{background:var(--szary)}
+.btn svg{width:20px;height:20px;flex:none}
+/* telefony dzialow */
+.dzialy-tel{background:var(--ziel);color:#fff}
+.dzialy-tel .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.dzialy-tel a{display:flex;flex-direction:column;gap:2px;padding:20px 22px;text-decoration:none;border-left:1px solid rgba(255,255,255,.22)}
+.dzialy-tel a:first-child{border-left:0;padding-left:0}
+.dzialy-tel small{font-size:14px;color:#D4EFCD;font-weight:600}
+.dzialy-tel b{font-size:22px;font-weight:800;letter-spacing:-.01em}
+.dzialy-tel a:hover b{text-decoration:underline}
+/* sekcje */
+section{padding:clamp(64px,9vw,116px) 0}
+.szare{background:var(--szary)}
+.lead{font-size:clamp(16.5px,1.3vw,19px);color:var(--tekst);max-width:62ch;margin:16px 0 0}
+.etykieta{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ziel);font-size:17px;margin-bottom:14px}
+.dzial{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.dzial.odwr .zdj{order:2}
+.zdj{position:relative}
+.zdj img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:0 120px 0 0}
+.odwr .zdj img{border-radius:120px 0 0 0}
+.uslugi{display:grid;gap:0;margin:26px 0 0;padding:0;list-style:none;border-top:1px solid var(--linia)}
+.uslugi li{padding:16px 0;border-bottom:1px solid var(--linia)}
+.uslugi b{display:block;font-size:18px;font-weight:800;margin-bottom:2px}
+.uslugi span{color:var(--tekst)}
+.dzial-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:28px}
+.dzial-cta .nr{font-weight:800;font-size:20px;text-decoration:none}
+.dzial-cta .nr:hover{color:var(--ziel)}
+.dzial-cta small{display:block;font-size:13.5px;font-weight:600;color:var(--tekst)}
+/* dotacje - ciemna */
+.ciemna{background:var(--czarny);color:#fff}
+.atuty{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:44px;background:#26302A}
+.atut{background:var(--czarny);padding:30px 28px 32px}
+.atut .lisc{width:30px;height:30px;margin-bottom:14px}
+.atut h3{font-size:21px;margin-bottom:8px}
+.atut p{margin:0;color:#BCC4BE}
+.ciemna .lead{color:#C7CEC9}
+/* kontakt */
+.kontakt{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px)}
+.adres{margin:26px 0 0;display:grid;gap:14px}
+.adres div{padding-left:16px;border-left:4px solid var(--ziel-j)}
+.adres b{display:block;font-size:17px}
+.adres span,.adres a{color:var(--tekst)}
+.adres a{font-weight:600;color:var(--czarny)}
+form{background:#fff;padding:clamp(24px,3vw,36px);border-top:6px solid var(--ziel);border-radius:0 0 60px 0}
+label{display:block;font-weight:600;font-size:15px;margin:0 0 6px}
+input,textarea,select{width:100%;font:400 16.5px/1.4 P,Arial,sans-serif;padding:13px 14px;border:1.5px solid #C3CBC5;border-radius:2px;background:#fff;color:var(--czarny);margin-bottom:16px}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--ziel);outline-offset:0;border-color:var(--ziel)}
+textarea{min-height:120px;resize:vertical}
+form .btn{width:100%}
+.uwaga{font-size:14px;color:var(--tekst);margin:12px 0 0;min-height:1em}
+/* stopka */
+footer{background:#0B0D0C;color:#A7AFA9;padding:46px 0 34px;font-size:15px}
+.stopka{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.stopka strong{color:#fff;display:block;font-size:17px;margin-bottom:6px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:#fff}
+.stopka-dol{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #222824;margin-top:30px;padding-top:22px}
+.pasek{display:none}
+@media (max-width:899px){
+ :root{--nag:62px}
+ .menu{display:none}
+ .menu.otwarte{display:flex;position:fixed;top:var(--nag);left:0;right:0;bottom:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:12px 20px;font-size:22px}
+ .menu.otwarte a{padding:16px 0;border-bottom:1px solid var(--linia)}
+ .menu.otwarte .tel{margin-top:20px;text-align:center;border:0;padding:16px}
+ .burger{display:grid;place-items:center;width:48px;height:48px;border:0;background:none;cursor:pointer;margin-right:-10px}
+ .burger svg{width:28px;height:28px}
+ .marka img{height:46px}
+ .hero{min-height:540px}
+ .filary{display:block}
+ .filar{display:none;height:100%}
+ .filar.glowny{display:block}
+ .filar.glowny img{object-position:60% 50%}
+ .hero::after{background:linear-gradient(180deg,rgba(8,12,9,.1) 0%,rgba(8,12,9,.45) 30%,rgba(8,12,9,.82) 55%,rgba(8,12,9,.95) 100%)}
+ .filar span{display:none}
+ .hero-tresc{padding:0 20px 24px}
+ .hero h1{font-size:clamp(30px,8.4vw,38px)}
+ .haslo{font-size:14.5px;margin-bottom:10px}
+ .hero p.opis{font-size:15.5px;margin-top:12px;line-height:1.55}
+ .cta{flex-direction:column;gap:10px;margin-top:24px}
+ .btn{width:100%;min-height:52px}
+ .dzialy-tel .wrap{grid-template-columns:1fr;padding:6px 20px}
+ .dzialy-tel a{border-left:0;border-top:1px solid rgba(255,255,255,.22);padding:14px 0;flex-direction:row;justify-content:space-between;align-items:baseline}
+ .dzialy-tel a:first-child{border-top:0}
+ .dzialy-tel b{font-size:19px;white-space:nowrap}
+ .dzialy-tel small{padding-right:12px}
+ .dzial,.kontakt{grid-template-columns:1fr}
+ .dzial.odwr .zdj{order:0}
+ .zdj img{border-radius:0 70px 0 0}
+ .odwr .zdj img{border-radius:70px 0 0 0}
+ .atuty{grid-template-columns:1fr}
+ .stopka{grid-template-columns:1fr 1fr}
+ .stopka>div:first-child{grid-column:1/-1}
+ footer{padding-bottom:96px}
+ .pasek{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;height:62px;background:var(--czarny);box-shadow:0 -4px 16px rgba(0,0,0,.18);transform:translateY(100%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s}
+ .pasek.on{transform:none;visibility:visible;transition:transform .3s ease,visibility 0s}
+ .pasek a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#fff;font-weight:800;font-size:16.5px}
+ .pasek a:first-child{background:var(--ziel)}
+ .pasek svg{width:20px;height:20px}
+}
+@media (max-width:899px) and (max-height:700px){
+ .hero h1{font-size:29px}
+ .hero p.opis{font-size:15px}
+ .haslo{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pasek{transition:none}}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lisc" viewBox="0 0 24 24"><path d="M3 21C3 9.5 10 3 21.5 2.5 21.8 14 15 21 3 21z" fill="currentColor"/><path d="M4 20C8 15 12 11 17 7" stroke="#fff" stroke-width="1.4" fill="none" stroke-linecap="round" opacity=".75"/></symbol></svg>
+<header class="top">
+ <div class="wrap">
+  <a class="marka" href="#start" aria-label="Green Garden Group - strona główna"><img src="img/logo.png" width="400" height="229" alt="Green Garden Group"></a>
+  <nav class="menu" id="menu" aria-label="Menu główne">
+   <a href="#moto">Moto</a>
+   <a href="#recykling">Recykling</a>
+   <a href="#eco">Eco</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="tel" href="tel:+48796221196">796 221 196</a>
+  </nav>
+  <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 7h22M3 14h22M3 21h22"/></svg></button>
+ </div>
+</header>
+
+<main id="start">
+<section class="hero" aria-label="Green Garden Group" style="padding:0">
+ <div class="filary">
+  <div class="filar"><img src="img/warsztat-720.webp" srcset="img/warsztat-720.webp 720w, img/warsztat.webp 1440w" sizes="34vw" width="1440" height="960" alt="" loading="lazy"><span><svg class="lisc"><use href="#lisc"/></svg>MOTO</span></div>
+  <div class="filar glowny"><img src="img/bigbag-720.webp" srcset="img/bigbag-720.webp 720w, img/bigbag.webp 1206w" sizes="(min-width:900px) 34vw, 100vw" width="1206" height="1296" alt="" fetchpriority="high"><span><svg class="lisc"><use href="#lisc"/></svg>RECYKLING</span></div>
+  <div class="filar"><img src="img/fotowoltaika-720.webp" srcset="img/fotowoltaika-720.webp 720w, img/fotowoltaika.webp 1440w" sizes="34vw" width="1440" height="1080" alt="" loading="lazy"><span><svg class="lisc"><use href="#lisc"/></svg>ECO</span></div>
+ </div>
+ <div class="hero-tresc">
+  <p class="haslo"><svg class="lisc"><use href="#lisc"/></svg>Czysta przyszłość. Realne rozwiązania.</p>
+  <h1>Serwis samochodowy, odbiór gruzu i&nbsp;instalacje OZE w&nbsp;Poddębiu</h1>
+  <p class="opis">Trzy działy w jednym miejscu: warsztat i serwis BMW z obsługą szkód OC/AC, odbiór odpadów budowlanych w big bagach oraz fotowoltaika i pompy ciepła z obsługą dotacji.</p>
+  <div class="cta">
+   <a class="btn btn-z" href="tel:+48796221196"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Zadzwoń: 796 221 196</a>
+   <a class="btn btn-b" href="#dzialy">Wybierz dział</a>
+  </div>
+ </div>
+</section>
+
+<div class="dzialy-tel" id="dzialy"><div class="wrap">
+ <a href="tel:+48577101289"><small>Moto: serwis, szkody OC/AC, BMW</small><b>577 101 289</b></a>
+ <a href="tel:+48796221196"><small>Recykling: gruz, big bagi, sprzątanie</small><b>796 221 196</b></a>
+ <a href="tel:+48607431408"><small>Eco: OZE, dotacje, montaż</small><b>607 431 408</b></a>
+</div></div>
+
+<section id="moto">
+ <div class="wrap dzial">
+  <div class="zdj"><img src="img/warsztat-720.webp" srcset="img/warsztat-720.webp 720w, img/warsztat.webp 1440w" sizes="(min-width:900px) 46vw, 100vw" width="1440" height="960" alt="Stanowisko w warsztacie samochodowym" loading="lazy"></div>
+  <div>
+   <p class="etykieta"><svg class="lisc"><use href="#lisc"/></svg>Moto</p>
+   <h2>Twoje auto w dobrych rękach</h2>
+   <p class="lead">Dwa warsztaty: serwis BMW i MINI, naprawy powypadkowe z polis OC/AC rozliczane bezgotówkowo oraz naprawy gotówkowe wszystkich marek.</p>
+   <ul class="uslugi">
+    <li><b>Serwis BMW i MINI</b><span>Diagnostyka komputerowa, mechanika, serwis bieżący i naprawy blacharsko-lakiernicze.</span></li>
+    <li><b>Obsługa szkód OC/AC</b><span>Od zgłoszenia i dokumentacji szkody, przez naprawę, po odbiór auta. Współpracujemy z ubezpieczycielami.</span></li>
+    <li><b>Warsztat wszystkich marek</b><span>Mechanik, elektryk, specjalista od systemów bezpieczeństwa, blacharz, lakiernik, klimatyzacja i wulkanizacja.</span></li>
+   </ul>
+   <div class="dzial-cta"><a class="btn btn-z" href="#kontakt">Umów wizytę</a><a class="nr" href="tel:+48577101289"><small>dział Moto</small>577 101 289</a></div>
+  </div>
+ </div>
+</section>
+
+<section id="recykling" class="szare">
+ <div class="wrap dzial odwr">
+  <div class="zdj"><img src="img/bigbag-720.webp" srcset="img/bigbag-720.webp 720w, img/bigbag.webp 1206w" sizes="(min-width:900px) 46vw, 100vw" width="1206" height="1296" alt="Załadunek worka big bag z gruzem na samochód z dźwigiem" loading="lazy"></div>
+  <div>
+   <p class="etykieta"><svg class="lisc"><use href="#lisc"/></svg>Recykling</p>
+   <h2>Gruz i odpady budowlane bez dźwigania</h2>
+   <p class="lead">Podstawiamy worki big bag, ładujemy odpady u Ciebie i wywozimy je do utylizacji. Wystarczy podać lokalizację i termin.</p>
+   <ul class="uslugi">
+    <li><b>Big bagi z odbiorem</b><span>Worki na gruz i odpady budowlane, odbierane po zapełnieniu.</span></li>
+    <li><b>Załadunek i wywóz</b><span>Zmieszane odpady budowlane, gruz, panele podłogowe, metale i niezużyte materiały.</span></li>
+    <li><b>Sprzątanie i opróżnianie</b><span>Działki, tereny, mieszkania, domy i garaże, przed remontem i po nim.</span></li>
+   </ul>
+   <div class="dzial-cta"><a class="btn btn-z" href="#kontakt">Zamów big bag</a><a class="nr" href="tel:+48796221196"><small>dział Recykling</small>796 221 196</a></div>
+  </div>
+ </div>
+</section>
+
+<section id="eco">
+ <div class="wrap dzial">
+  <div class="zdj"><img src="img/fotowoltaika-720.webp" srcset="img/fotowoltaika-720.webp 720w, img/fotowoltaika.webp 1440w" sizes="(min-width:900px) 46vw, 100vw" width="1440" height="1080" alt="Instalacja fotowoltaiczna na dachu domu" loading="lazy"></div>
+  <div>
+   <p class="etykieta"><svg class="lisc"><use href="#lisc"/></svg>Eco</p>
+   <h2>Energia ze słońca i ciepło z dotacją</h2>
+   <p class="lead">Fotowoltaika, magazyny energii, pompy ciepła, piece na pellet i klimatyzacja. Jedna osoba prowadzi Cię od audytu, przez dobór i montaż, po rozliczenie dotacji.</p>
+   <ul class="uslugi">
+    <li><b>Audyt energetyczny</b><span>Analiza potrzeb energetycznych i warunków cieplnych budynku zgodnie z aktualnymi przepisami.</span></li>
+    <li><b>Dobór, montaż, serwis</b><span>Coroczne serwisy montowanych urządzeń przez minimum 10 lat bez dodatkowych opłat.</span></li>
+    <li><b>Dotacja w Twoim imieniu</b><span>Pozyskujemy dofinansowanie, a pieniądze trafiają bezpośrednio na Twój rachunek.</span></li>
+   </ul>
+   <div class="dzial-cta"><a class="btn btn-z" href="#kontakt">Umów audyt</a><a class="nr" href="tel:+48607431408"><small>dział Eco</small>607 431 408</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="ciemna">
+ <div class="wrap">
+  <h2>Jedna firma, trzy działy</h2>
+  <p class="lead">W serwisie przy ul. Nasielskiej 15 w Poddębiu umówisz wizytę u mechanika, przekażesz szkodę z polisy OC/AC, odbierzesz worki big bag i porozmawiasz z doradcą od OZE.</p>
+  <div class="atuty">
+   <div class="atut"><svg class="lisc"><use href="#lisc"/></svg><h3>Bez gotówki przy szkodzie</h3><p>Naprawa z polisy OC/AC rozliczana bezpośrednio z ubezpieczycielem.</p></div>
+   <div class="atut"><svg class="lisc"><use href="#lisc"/></svg><h3>10 lat serwisu OZE</h3><p>Coroczne przeglądy montowanych urządzeń bez dodatkowych opłat, długie gwarancje firmy i producenta.</p></div>
+   <div class="atut"><svg class="lisc"><use href="#lisc"/></svg><h3>Odpady pod kontrolą</h3><p>Od podstawienia worka do utylizacji, a po remoncie także sprzątanie terenu.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="kontakt" class="szare">
+ <div class="wrap kontakt">
+  <div>
+   <p class="etykieta"><svg class="lisc"><use href="#lisc"/></svg>Kontakt i rezerwacje</p>
+   <h2>Napisz, czego potrzebujesz</h2>
+   <p class="lead">Wybierz dział, opisz zlecenie i zostaw numer. Możesz też zadzwonić bezpośrednio do właściwego działu.</p>
+   <div class="adres">
+    <div><b>Serwis i biuro</b><span>ul. Nasielska 15, 05-124 Poddębie</span></div>
+    <div><b>Telefony działów</b><span>Moto <a href="tel:+48577101289">577 101 289</a> &middot; Recykling <a href="tel:+48796221196">796 221 196</a> &middot; Eco <a href="tel:+48607431408">607 431 408</a></span></div>
+    <div><b>E-mail</b><a href="mailto:biuro@greengardengroup.pl">biuro@greengardengroup.pl</a></div>
+   </div>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.uwaga').textContent='To podgląd strony, formularz zacznie wysyłać wiadomości na docelowej stronie.'">
+   <label for="f-dzial">Dział</label>
+   <select id="f-dzial" name="dzial"><option>Moto: serwis, naprawa, szkoda OC/AC</option><option>Serwis BMW i MINI</option><option>Recykling: big bag, wywóz gruzu, sprzątanie</option><option>Eco: audyt, OZE, dotacja</option></select>
+   <label for="f-imie">Imię i nazwisko</label>
+   <input id="f-imie" name="imie" autocomplete="name">
+   <label for="f-tel">Telefon</label>
+   <input id="f-tel" name="tel" type="tel" autocomplete="tel">
+   <label for="f-opis">Opis zlecenia (np. model auta, lokalizacja i termin big baga)</label>
+   <textarea id="f-opis" name="opis"></textarea>
+   <button class="btn btn-z" type="submit">Wyślij zgłoszenie</button>
+   <p class="uwaga" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="stopka">
+   <div><strong>Green Garden Group Sp. z o.o.</strong>Gnaty-Lewiski 4, 06-120 Gnaty-Lewiski<br>NIP 5681637042, KRS 0001199865</div>
+   <div><strong>Moto</strong><a href="tel:+48577101289">577 101 289</a></div>
+   <div><strong>Recykling</strong><a href="tel:+48796221196">796 221 196</a></div>
+   <div><strong>Eco</strong><a href="tel:+48607431408">607 431 408</a></div>
+  </div>
+  <div class="stopka-dol"><span>&copy; 2026 Green Garden Group</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=greengardengroup.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
+ </div>
+</footer>
+
+<nav class="pasek" aria-label="Szybki kontakt">
+ <a href="tel:+48796221196"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Zadzwoń</a>
+ <a href="#dzialy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Działy</a>
+</nav>
+
+<script>
+(function(){
+ var b=document.querySelector('.burger'),m=document.getElementById('menu');
+ b.addEventListener('click',function(){var o=m.classList.toggle('otwarte');b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''});
+ m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('otwarte');b.setAttribute('aria-expanded','false');document.body.style.overflow=''}});
+ var p=document.querySelector('.pasek'),c=document.querySelector('.hero .cta');
+ if(c&&'IntersectionObserver' in window){new IntersectionObserver(function(e){p.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(c)}
+})();
+</script>
+</body>
+</html>
